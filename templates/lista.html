@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MobileFlix - {{ titulo }}</title>
+    <link rel="icon" href="/static/img/icone_logo.svg">
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .page-title {
+            padding: 40px 60px 20px 60px;
+            font-size: 32px;
+            color: #fff;
+        }
+
+        .no-results {
+            padding: 20px 60px;
+            color: #aaa;
+            font-size: 18px;
+        }
+
+        @media (max-width: 768px) {
+            .page-title, .no-results {
+                padding: 20px !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <a href="/">
+                <img src="/static/img/logo_mf.webp" alt="Logo">
+            </a>
+        </div>
+        <nav class="nav">
+            <a href="/">Home</a>
+            <a href="/filmes_lista">Filmes</a>
+            <a href="/series_lista">Séries</a>
+            <a href="/categorias">Categorias</a>
+        </nav>
+        <div class="actions">
+            <button class="add-movie" style="margin-right: 15px;">+</button>
+            <div class="profile-icon" style="background: #333; border-radius: 50%; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;">👤</div>
+        </div>
+    </header>
+
+    <h1 class="page-title">{{ titulo }}</h1>
+
+    {% if filmes %}
+    <div class="lista-catalog">
+        {% for filme in filmes %}
+        <a href="/assistir/{{ filme.id }}" style="text-decoration: none; color: inherit;">
+            <div class="movie-card">
+                {% if filme.is_new %}
+                <span class="badge-new">Novo</span>
+                {% endif %}
+                <img src="{{ filme.imagem }}">
+                <h3>{{ filme.titulo }}</h3>
+                <p>{{ filme.categoria }} • {{ filme.ano }}</p>
+            </div>
+        </a>
+        {% endfor %}
+    </div>
+    {% else %}
+    <p class="no-results">Nenhum título encontrado em {{ titulo }}.</p>
+    {% endif %}
+
+    <footer>
+        <p style="text-align: center; color: #555; padding: 40px;">MobileFlix • Projeto acadêmico</p>
+    </footer>
+</body>
+</html>

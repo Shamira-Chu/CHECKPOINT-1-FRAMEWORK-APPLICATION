@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/static/img/icone_logo.svg">
+    <title>MobileFlix</title>
+    <link rel="stylesheet" href="/static/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+
+        <div class="logo">
+            <img src="/static/img/logo_mf.webp">
+        </div>
+
+        <nav class="nav">
+            <a href="/">Home</a>
+            <a href="/filmes_lista">Filmes</a>
+            <a href="/series_lista">Séries</a>
+            <a href="/categorias">Categorias</a>
+        </nav>
+
+        <div class="search-box">
+
+            <input type="text" id="searchInput" placeholder="Buscar filmes...">
+
+        </div>
+
+        <div class="actions">
+            <button class="add-movie">+</button>
+            
+            <div class="profile-container" id="profileContainer">
+                <div class="profile-icon" id="profileBtn">👤</div>
+                
+                <div class="dropdown-menu" id="profileDropdown" style="width: 320px;">
+                    <div class="dropdown-header">
+                        <div class="user-avatar">S</div>
+                        <div class="user-info">
+                            <h4>Shamira Admin</h4>
+                            <p>Premium Member</p>
+                        </div>
+                    </div>
+                    
+                    <div class="dropdown-content">
+                        <div class="dropdown-section" style="padding: 10px 20px; font-size: 12px; font-weight: bold; color: #888; text-transform: uppercase;">
+                            Seus Uploads (Continuar)
+                        </div>
+                        
+                        <!-- Lista simulada de Series que o usuário subiu e quer por mais eps -->
+                        <div class="dropdown-item series-upload-btn" data-serie="Demon Slayer">
+                            <img src="https://spacegeek.net.br/wp-content/uploads/2025/04/Especiais-de-Demon-Slayer-Kimetsu-no-Yaiba-ja-estao-na-Crunchyroll.jpg" style="width: 40px; height: 40px; border-radius: 4px; object-fit: cover;">
+                            <div style="flex-grow: 1;">
+                                <div style="font-weight: 500; color: #fff;">Demon Slayer</div>
+                                <div style="font-size: 11px; color: #aaa;">Adicionar Episódio 2...</div>
+                            </div>
+                            <span style="color: #e50914; font-size: 20px;">+</span>
+                        </div>
+
+                        <div class="dropdown-item series-upload-btn" data-serie="One Piece: A Série">
+                            <img src="https://rollingstone.com.br/wp-content/uploads/2026/03/Segunda-temporada-de-ONE-PIECE-A-Serie-estreia-com-100-de-aprovacao-da-critica-800x450.jpg" style="width: 40px; height: 40px; border-radius: 4px; object-fit: cover;">
+                            <div style="flex-grow: 1;">
+                                <div style="font-weight: 500; color: #fff;">One Piece: A Série</div>
+                                <div style="font-size: 11px; color: #aaa;">Adicionar Episódio 2...</div>
+                            </div>
+                            <span style="color: #e50914; font-size: 20px;">+</span>
+                        </div>
+
+                        <hr style="border-color: #333; margin: 10px 0;">
+                        
+                        <div class="dropdown-item">
+                            ⚙️ Configurações da Conta
+                        </div>
+                        <div class="dropdown-item text-danger">
+                            🚪 Sair
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <section class="hero" id="hero-section">
+
+        <div class="hero-slide active"
+            style="background-image: url('https://spacegeek.net.br/wp-content/uploads/2025/04/Especiais-de-Demon-Slayer-Kimetsu-no-Yaiba-ja-estao-na-Crunchyroll.jpg')">
+
+            <div class="hero-content">
+                <h1>Demon Slayer</h1>
+                <p>Quando um jovem perde sua família para demônios, ele inicia uma jornada para salvar sua irmã.</p>
+
+                <div class="hero-buttons">
+                    <button class="watch">▶ Assistir</button>
+                    <button class="list">+ Minha Lista</button>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="hero-slide"
+            style="background-image: url('https://occ-0-8407-2219.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXlGE_81TVyWadhxe1mRoHwHbu-k4-niKIcCPL3MDPgdSBfNsSxNF1HqtOZDu5czYMzMY_Z2a7S08C1RGwI_CX0z-MAR-a1dVdHz.jpg?r=835')">
+
+            <div class="hero-content">
+                <h1>Interstellar</h1>
+                <p>Uma jornada épica pelo espaço em busca de um novo lar para a humanidade.</p>
+
+                <div class="hero-buttons">
+                    <button class="watch">▶ Assistir</button>
+                    <button class="list">+ Minha Lista</button>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="hero-slide"
+            style="background-image: url('https://heroichollywood.com/wp-content/uploads/2020/07/Batman_Mask_of_the_Phantasm_Netflix.jpg')">
+
+            <div class="hero-content">
+                <h1>Batman</h1>
+                <p>O vigilante de Gotham enfrenta uma nova ameaça que desafia seus limites.</p>
+
+                <div class="hero-buttons">
+                    <button class="watch">▶ Assistir</button>
+                    <button class="list">+ Minha Lista</button>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="section" id="em-alta-section">
+
+        <h2>Em Alta</h2>
+
+        <div class="carousel">
+
+            {% for filme in filmes %}
+            {% if filme.id in [4, 7, 8, 9] %}
+            <a href="/assistir/{{ filme.id }}" style="text-decoration: none; color: inherit;">
+                <div class="movie-card">
+                    <img src="{{ filme.imagem }}">
+                    <h3>{{ filme.titulo }}</h3>
+                </div>
+            </a>
+            {% endif %}
+            {% endfor %}
+
+        </div>
+
+    </section>
+
+
+
+    <section class="section" id="continuar-assistindo-section">
+
+        <h2>Continuar Assistindo</h2>
+
+        <div class="carousel">
+
+            {% for filme in filmes %}
+            {% if filme.id in [5, 6, 1] %}
+            <a href="/assistir/{{ filme.id }}" style="text-decoration: none; color: inherit;">
+                <div class="movie-card">
+                    <img src="{{ filme.imagem }}">
+                    <h3>{{ filme.titulo }}</h3>
+                </div>
+            </a>
+            {% endif %}
+            {% endfor %}
+
+        </div>
+
+    </section>
+
+
+
+    <section class="section" id="catalogo-section">
+
+        <h2 id="catalogo-title">Catálogo</h2>
+
+        <div class="catalog">
+
+            {% for filme in filmes_catalogo %}
+            <a href="/assistir/{{ filme.id }}" style="text-decoration: none; color: inherit;">
+                <div class="movie-card">
+                    {% if filme.is_new %}
+                    <span class="badge-new">Novo</span>
+                    {% endif %}
+                    <img src="{{ filme.imagem }}">
+                    <h3>{{ filme.titulo }}</h3>
+                    <p>{{ filme.categoria }} • {{ filme.ano }}</p>
+                </div>
+            </a>
+            {% endfor %}
+
+        </div>
+
+    </section>
+
+
+
+    <section class="section" id="sugestoes-section">
+
+        <h2>Sugestões para você</h2>
+
+        <div class="carousel">
+
+            {% for filme in filmes %}
+            {% if filme.id in sugestoes_ids %}
+            <a href="/assistir/{{ filme.id }}" style="text-decoration: none; color: inherit;">
+                <div class="movie-card">
+                    <img src="{{ filme.imagem }}">
+                    <h3>{{ filme.titulo }}</h3>
+                    <p>{{ filme.categoria }} • {{ filme.ano }}</p>
+                </div>
+            </a>
+            {% endif %}
+            {% endfor %}
+
+        </div>
+
+    </section>
+
+
+    <div id="movieModal" class="modal">
+
+        <div class="modal-content">
+            
+            <div class="modal-header">
+                <h2>Novo Filme / Série</h2>
+                <span class="close-modal">&times;</span>
+            </div>
+
+            <input id="titulo" placeholder="Título">
+
+            <input id="categoria" placeholder="Categoria">
+
+            <select id="tipo" onchange="toggleEpisodioCampos()">
+                <option value="Filme">Filme</option>
+                <option value="Série">Série</option>
+            </select>
+
+            <select id="classificacao">
+                <option value="Livre">Livre</option>
+                <option value="+10">+10</option>
+                <option value="+12">+12</option>
+                <option value="+14">+14</option>
+                <option value="+16">+16</option>
+                <option value="+18">+18</option>
+            </select>
+
+            <input id="ano" placeholder="Ano">
+
+            <textarea id="descricao" placeholder="Descrição"></textarea>
+
+            <div id="episodio-container" style="display: none; flex-direction: column; gap: 15px;">
+                <input id="nome_episodio" placeholder="Nome do Episódio (Obrigatório para Séries)">
+                
+                <label for="arquivo_midia" class="file-label">Escolher Arquivo de Vídeo (Episódio/Filme)</label>
+                <input type="file" id="arquivo_midia" accept="video/*" style="display:none;">
+                <span id="video-file-name" style="font-size: 12px; color: #aaa; text-align: center;">Nenhum vídeo selecionado</span>
+            </div>
+
+            <label for="imagem" class="file-label">Escolher Imagem de Capa</label>
+            <input type="file" id="imagem" accept="image/*" style="display:none;">
+            <span id="file-name" style="font-size: 12px; color: #aaa; text-align: center;">Nenhuma imagem selecionada</span>
+
+            <button onclick="salvarFilme()">Salvar</button>
+
+        </div>
+
+    </div>
+
+    <div id="toast" class="toast">Mensagem de Sucesso</div>
+
+    <footer>
+        <p>MobileFlix • Projeto acadêmico</p>
+    </footer>
+
+    <script src="/static/scripts.js"></script>
+</body>
+
+</html>

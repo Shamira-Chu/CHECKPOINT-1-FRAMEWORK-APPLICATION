@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MobileFlix - Categorias</title>
+    <link rel="icon" href="/static/img/icone_logo.svg">
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .page-title {
+            padding: 40px 60px 20px 60px;
+            font-size: 32px;
+            color: #fff;
+        }
+
+        .cat-card {
+            background: linear-gradient(135deg, #181818, #222);
+            border: 1px solid #333;
+            border-radius: 8px;
+            padding: 40px 20px;
+            text-align: center;
+            font-size: 22px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .cat-card:hover {
+            transform: scale(1.05);
+            border-color: #e50914;
+            background: linear-gradient(135deg, #222, #333);
+        }
+
+        @media (max-width: 768px) {
+            .page-title, .cat-grid {
+                padding: 20px !important;
+            }
+            .cat-card {
+                font-size: 18px;
+                padding: 30px 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <a href="/">
+                <img src="/static/img/logo_mf.webp" alt="Logo">
+            </a>
+        </div>
+        <nav class="nav">
+            <a href="/">Home</a>
+            <a href="/filmes_lista">Filmes</a>
+            <a href="/series_lista">Séries</a>
+            <a href="/categorias">Categorias</a>
+        </nav>
+        <div class="actions">
+            <button class="add-movie" style="margin-right: 15px;">+</button>
+            <div class="profile-icon" style="background: #333; border-radius: 50%; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;">👤</div>
+        </div>
+    </header>
+
+    <h1 class="page-title">Gêneros e Categorias</h1>
+
+    <div class="cat-grid">
+        {% for cat in categorias %}
+        <a href="/categoria/{{ cat }}" style="text-decoration: none; color: inherit;">
+            <div class="cat-card">
+                {{ cat }}
+            </div>
+        </a>
+        {% endfor %}
+    </div>
+
+    <footer>
+        <p style="text-align: center; color: #555; padding: 40px;">MobileFlix • Projeto acadêmico</p>
+    </footer>
+</body>
+</html>
