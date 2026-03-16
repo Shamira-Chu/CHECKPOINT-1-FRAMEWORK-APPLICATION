@@ -38,16 +38,38 @@ O **MobileFlix** permite que usuários gerenciem um catálogo de mídia de forma
 
 ## ⚙️ Como Executar Localmente
 
-1. Certifique-se de ter o Python instalado.
-2. Instale as dependências necessárias:
-   ```bash
-   pip install fastapi uvicorn pydantic jinja2
-   ```
-3. Execute o servidor a partir da raiz do projeto:
-   ```bash
-   uvicorn main:app --reload
-   ```
-4. Acesse no seu navegador: `http://localhost:8000`
+### 1. Pré-requisitos
+- Ter o **Python 3.9+** instalado.
+
+---
+
+### 2. Passo a Passo para Execução
+
+#### A. Configurar Ambiente Virtual
+```powershell
+# Criar o ambiente
+python -m venv venv
+
+# Ativar (Windows)
+.\venv\Scripts\activate
+
+# Ativar (Linux/macOS)
+source venv/bin/activate
+```
+
+#### B. Instalar Dependências
+```bash
+pip install -r requirements.txt
+```
+
+#### C. Rodar o Servidor
+```bash
+uvicorn main:app --reload
+```
+
+### 4. Acesso
+- **Aplicação:** [http://localhost:8000](http://localhost:8000)
+- **Documentação API:** [http://localhost:8000/docs](http://localhost:8000/docs)
 
 ---
 *Projeto desenvolvido para fins acadêmicos - MobileFlix 2026*
